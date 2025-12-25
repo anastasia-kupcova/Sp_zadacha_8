@@ -1,0 +1,1 @@
+public class n{private e b;private int c;public void a(){f.l.d("i: "+b);f.l.d("m: "+c);}public static void h(e[]j){n g=new n();g.a();}}
